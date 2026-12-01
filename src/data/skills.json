@@ -5,6 +5,7 @@
       "title": "AI & automation",
       "blurb": "Applied AI shipped inside real products, not demos.",
       "items": [
+        { "name": "Generative AI & LLMs", "level": "primary" },
         { "name": "AI agents & workflow automation", "level": "primary" },
         { "name": "RAG pipelines", "level": "primary" },
         { "name": "Prompt engineering", "level": "primary" },
@@ -84,7 +85,9 @@
         { "name": "Code review & architecture", "level": "primary" },
         { "name": "Git (GitHub, GitLab, Bitbucket)", "level": "primary" },
         { "name": "Jira & Confluence", "level": "primary" },
-        { "name": "Team leadership & client handling", "level": "primary" }
+        { "name": "Team leadership & client handling", "level": "primary" },
+        { "name": "Product strategy & go-to-market", "level": "primary" },
+        { "name": "Android apps & Google Play publishing", "level": "working" }
       ]
     }
   ]

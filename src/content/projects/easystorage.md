@@ -2,7 +2,7 @@
 title: "EasyStorage Booking Platform"
 description: "A booking platform for easyGroup's UK self-storage brand that increased orders and became a profitable channel."
 order: 4
-featured: true
+featured: false
 category: "Commerce & booking"
 role: "Senior engineer — built the booking platform from scratch to live"
 period: "2024 – 2025"

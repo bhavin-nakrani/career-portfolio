@@ -227,7 +227,36 @@ function city(a) {
   ${line(672, 404, 230, C.muted)}${line(672, 430, 260, C.border)}${line(672, 456, 180, C.border)}`;
 }
 
+function lexora(a) {
+  const tools = [
+    ["EMI", a], ["GST", C.muted], ["PDF", "#A7B8FF"], ["IMG", C.muted],
+    ["JSON", C.muted], ["JWT", a], ["TAX", C.muted], ["UUID", C.muted],
+    ["CRON", "#A7B8FF"], ["HASH", C.muted], ["WEBP", C.muted], ["AGE", a],
+  ];
+  const tiles = tools
+    .map(([label, col], i) => {
+      const x = 40 + (i % 4) * 140;
+      const y = 50 + Math.floor(i / 4) * 130;
+      return `${rect(x, y, 120, 110, C.raised, 16, `stroke="${col === a ? a : C.border}" stroke-width="2"`)}
+      ${rect(x + 18, y + 18, 30, 30, col, 8, 'fill-opacity="0.85"')}${t(x + 18, y + 84, label, 18, C.text, { mono: true, weight: 600 })}`;
+    })
+    .join("");
+  const apps = [a, "#A7B8FF", "#FFD166", "#6EE7F2", "#FF9F43", "#C4A7FF"];
+  const rows = apps
+    .map((col, i) => `${rect(24, 70 + i * 62, 44, 44, col, 12)}${line(84, 80 + i * 62, 150 - (i % 3) * 25, C.muted)}${line(84, 100 + i * 62, 100, C.border, 8)}`)
+    .join("");
+  return `<g>${tiles}${pill(40, 450, "63+ tools", a)}${pill(160, 450, "9 languages", C.muted)}${pill(300, 450, "no uploads", C.muted)}</g>
+  <g transform="translate(680 30)">
+    ${rect(0, 0, 290, 476, C.raised, 36, `stroke="${C.border}" stroke-width="2"`)}
+    ${rect(115, 16, 60, 10, C.border, 5)}
+    ${t(24, 54, "Lexora Labs", 18, C.text, { weight: 700 })}
+    ${rows}
+    ${rect(24, 444, 242, 2, C.border, 1)}
+  </g>`;
+}
+
 const covers = [
+  ["lexora-labs", "#B7F36B", "lexoratools.com", lexora],
   ["linkyfy", "#B7F36B", "linkyfy.ai", linkyfy],
   ["kivip-concierge", "#A7B8FF", "kivip-concierge.com", kivip],
   ["alphatheta-pioneer-dj", "#6EE7F2", "crm · repair claims", crm],

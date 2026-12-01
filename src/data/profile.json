@@ -1,15 +1,16 @@
 {
   "name": "Bhavinkumar Nakrani",
   "shortName": "Bhavin Nakrani",
-  "role": "Technical Project Manager",
+  "role": "Co-Founder at Lexora Labs",
+  "tagline": "AI & Generative AI Specialist",
   "headline": "I build AI-powered products and the dependable platforms underneath them.",
-  "positioning": "Technical Project Manager and senior full-stack engineer with 16+ years of shipping ERP systems, booking platforms, SaaS products and AI agents for clients across Europe, the UK, Asia and the USA.",
+  "positioning": "Co-Founder of Lexora Labs, AI & Generative AI specialist and former Technical Project Manager, with 16+ years of shipping SaaS products, AI agents, ERP systems and mobile apps for clients across Europe, the UK, Asia and the USA.",
   "summary": [
-    "I'm a hands-on Technical Project Manager and senior full-stack engineer based in Ahmedabad, India. For 16+ years I've built products for clients and employers across Germany, the UK, Denmark, Thailand and India — from municipal portals and real-estate networks to ERP systems used on three continents.",
-    "My core is PHP (Symfony, Laravel) and Python, backed by AWS, DevOps and solid database design. Lately my focus is applied AI: LLM-powered agents, RAG pipelines, OCR and prompt engineering wired into real business workflows.",
-    "Today I lead a team of 10–13 people, yet around 80% of my day is still hands-on development. I'm a contributor to the Symfony framework and I enjoy turning ambiguous requirements into systems that stay maintainable for years."
+    "I'm the Co-Founder of Lexora Labs, an AI-focused product company in Ahmedabad, India, where I turn ideas into practical products by combining AI, Generative AI, automation and modern software engineering. For 16+ years before that I built products for clients and employers across Germany, the UK, Denmark, Thailand and India — from municipal portals and real-estate networks to ERP systems used on three continents.",
+    "My core is PHP (Symfony, Laravel) and Python, backed by AWS, DevOps and solid database design. My focus now is applied AI: LLMs, AI agents, RAG pipelines and prompt engineering wired into SaaS products, browser tools and Android apps.",
+    "At Lexora Labs I own product vision, technology strategy and execution, from research and architecture to launch, Google Play publishing and growth. Before that I led a 10–13 person team as a Technical Project Manager while staying around 80% hands-on. I'm also a contributor to the Symfony framework."
   ],
-  "resumeSummary": "Hands-on Technical Project Manager and senior full-stack engineer with 16+ years of building products for clients in Germany, the UK, Denmark, Thailand and India. Core in PHP (Symfony, Laravel) and Python with AWS and DevOps; currently focused on applied AI — LLM agents, RAG, OCR and prompt engineering in production. I lead a 10–13 person team while staying ~80% hands-on, and I contribute to the Symfony framework.",
+  "resumeSummary": "Co-Founder of Lexora Labs and AI & Generative AI specialist with 16+ years of building products for clients in Germany, the UK, Denmark, Thailand and India. I lead product vision, strategy and execution for AI-powered SaaS, web tools and Android apps. Core in PHP (Symfony, Laravel), Python, AWS and DevOps, with LLMs, AI agents and RAG in production. Previously a hands-on Technical Project Manager and a Symfony contributor.",
   "location": "Ahmedabad, Gujarat, India",
   "email": "bhavin.it8488@gmail.com",
   "nationality": "Indian",
@@ -22,10 +23,10 @@
   "avatarImage": "images/profile/avatar.webp",
   "resumePath": "documents/Bhavinkumar-Nakrani-Resume.pdf",
   "focus": [
-    "AI agents & RAG",
-    "Symfony & Laravel",
-    "AWS & DevOps",
-    "Team leadership"
+    "Generative AI & agents",
+    "AI product development",
+    "SaaS & mobile apps",
+    "Symfony, Laravel & AWS"
   ],
   "socialLinks": [
     {

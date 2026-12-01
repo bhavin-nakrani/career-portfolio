@@ -24,7 +24,7 @@ const {
   noindex = false,
 } = Astro.props;
 
-const fullTitle = title ? `${title} — ${site.siteName}` : `${site.siteName} — ${profile.role} & AI-focused Full-Stack Engineer`;
+const fullTitle = title ? `${title} — ${site.siteName}` : `${site.siteName} — ${profile.tagline} & ${profile.role}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const ogImageUrl = absoluteUrl(ogImage, Astro.site);
 const ld = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
