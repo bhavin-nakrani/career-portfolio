@@ -1,5 +1,5 @@
 ---
-// Two-page A4 resume. Rendered on /resume/ (on-screen preview) and /resume/print/ (PDF source).
+// Three-page A4 resume. Rendered on /resume/ (on-screen preview) and /resume/print/ (PDF source).
 // Pages are split explicitly so the PDF layout is predictable.
 import { getCollection } from "astro:content";
 import profile from "../data/profile.json";
@@ -12,13 +12,14 @@ import { absoluteUrl, formatMonth, url } from "../lib/url";
 
 const projects = (await getCollection("projects")).sort((a, b) => a.data.order - b.data.order);
 const roles = experience.roles;
-const PAGE_ONE_ROLES = 4;
+const PAGE_ONE_ROLES = 3;
 const siteUrl = absoluteUrl("", Astro.site);
 const prettySite = siteUrl.replace(/^https?:\/\//, "").replace(/\/$/, "");
 const linkedin = profile.socialLinks.find((l) => l.id === "linkedin")!;
 const github = profile.socialLinks.find((l) => l.id === "github")!;
 const strip = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 const projectLink = (p: (typeof projects)[number]) => p.data.links[0]?.url;
+const lexoraPlay = "https://play.google.com/store/apps/dev?id=4710292032984745153";
 const shortRange = (s: string, e: string | null) =>
   `${formatMonth(s)} – ${formatMonth(e)}`;
 ---
@@ -28,7 +29,7 @@ const shortRange = (s: string, e: string | null) =>
   <section class="sheet" aria-label="Resume page 1">
     <header class="hero">
       <div class="hero-text">
-        <p class="kicker"><span class="dot"></span>{profile.role} · AI-focused Full-Stack Engineer</p>
+        <p class="kicker"><span class="dot"></span>{profile.role} · {profile.tagline}</p>
         <h1>{profile.name}</h1>
         <p class="headline">{profile.headline}</p>
         <ul class="contact">
@@ -76,7 +77,7 @@ const shortRange = (s: string, e: string | null) =>
           <ul>
             {skills.groups[0]!.items.map((s) => <li>{s.name}</li>)}
           </ul>
-          <p>Shipped in production: Linkyfy (AI outreach SaaS), KiViP-Concierge (AI agents with human review) and Veroxos (enterprise AI copilot).</p>
+          <p>Shipped in production: Lexora Tools (63+ browser tools) and Android apps at Lexora Labs, Linkyfy (AI outreach SaaS), KiViP-Concierge (AI agents with human review) and Veroxos (enterprise AI copilot).</p>
         </section>
         {skills.groups.slice(1, 4).map((g) => (
           <section>
@@ -88,7 +89,7 @@ const shortRange = (s: string, e: string | null) =>
         ))}
       </aside>
     </div>
-    <footer class="foot"><span>{profile.name} · Resume</span><span>1 / 2</span></footer>
+    <footer class="foot"><span>{profile.name} · Resume</span><span>1 / 3</span></footer>
   </section>
 
   <!-- Page 2 -->
@@ -107,21 +108,6 @@ const shortRange = (s: string, e: string | null) =>
               <p class="stack">{r.technologies.join(" · ")}</p>
             </article>
           ))}
-        </section>
-
-        <section>
-          <h2>Selected projects</h2>
-          <div class="projects">
-            {projects.map((p) => (
-              <article class="project">
-                <h3>
-                  {p.data.title}
-                  {projectLink(p) && <a href={projectLink(p)}>{strip(projectLink(p)!)}</a>}
-                </h3>
-                <p>{p.data.description}</p>
-              </article>
-            ))}
-          </div>
         </section>
       </div>
 
@@ -143,6 +129,35 @@ const shortRange = (s: string, e: string | null) =>
             ))}
           </ul>
         </section>
+      </aside>
+    </div>
+    <footer class="foot"><span>{prettySite}</span><span>2 / 3</span></footer>
+  </section>
+
+  <!-- Page 3 -->
+  <section class="sheet" aria-label="Resume page 3">
+    <div class="cols cols-2">
+      <div class="main">
+        <section>
+          <h2>Selected projects</h2>
+          <div class="projects">
+            {projects.map((p) => (
+              <article class="project">
+                <h3>
+                  {p.data.title}
+                  {projectLink(p) && <a href={projectLink(p)}>{strip(projectLink(p)!)}</a>}
+                </h3>
+                <p class="project-meta">{p.data.context} · {p.data.period}</p>
+                <p>{p.data.description}</p>
+                {p.data.results.length > 0 && <ul>{p.data.results.map((r) => <li>{r}</li>)}</ul>}
+                <p class="stack">{p.data.technologies.join(" · ")}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      </div>
+
+      <aside class="side">
         <section>
           <h2>Education</h2>
           <ul class="list">
@@ -164,9 +179,19 @@ const shortRange = (s: string, e: string | null) =>
           <h2>Languages</h2>
           <p class="note">{profile.languages.join(" · ")} · Nationality: {profile.nationality}</p>
         </section>
+        <section>
+          <h2>Links</h2>
+          <ul class="list">
+            <li><strong>Lexora Tools</strong><br /><a href="https://lexoratools.com/">lexoratools.com</a></li>
+            <li><strong>Lexora Labs on Google Play</strong><br /><a href={lexoraPlay}>{strip(lexoraPlay).replace(/\?.*$/, "")}</a></li>
+            {profile.socialLinks.filter((l) => l.id !== "linkedin").map((l) => (
+              <li><strong>{l.label}</strong><br /><a href={l.url}>{strip(l.url)}</a></li>
+            ))}
+          </ul>
+        </section>
       </aside>
     </div>
-    <footer class="foot"><span>{prettySite}</span><span>2 / 2</span></footer>
+    <footer class="foot"><span>{prettySite}</span><span>3 / 3</span></footer>
   </section>
 </div>
 
@@ -415,7 +440,7 @@ const shortRange = (s: string, e: string | null) =>
   .projects {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2.6mm 5mm;
+    gap: 5mm 6mm;
   }
   .project h3 {
     font-size: 8.8pt;
@@ -434,6 +459,34 @@ const shortRange = (s: string, e: string | null) =>
     margin: 0.8mm 0 0;
     font-size: 7.6pt;
     color: var(--r-text);
+  }
+  .project .project-meta {
+    margin-top: 0.6mm;
+    font-size: 6.8pt;
+    color: var(--r-muted);
+  }
+  .project ul {
+    margin: 1mm 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .project li {
+    position: relative;
+    padding-left: 3.2mm;
+    margin-top: 0.4mm;
+    font-size: 7.3pt;
+  }
+  .project li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 1.6mm;
+    height: 1px;
+    background: var(--r-accent-ink);
+  }
+  .project .stack {
+    font-size: 6.2pt;
   }
 
   .ai {
@@ -504,6 +557,7 @@ const shortRange = (s: string, e: string | null) =>
     font-size: 7.2pt;
   }
   .list a {
+    overflow-wrap: anywhere;
     font-family: "JetBrains Mono Variable", monospace;
     font-size: 6.8pt;
     color: var(--r-accent-ink);

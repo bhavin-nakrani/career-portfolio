@@ -1,17 +1,32 @@
 {
   "roles": [
     {
+      "id": "lexora",
+      "company": "Lexora Labs",
+      "title": "Co-Founder",
+      "location": "Ahmedabad, India",
+      "startDate": "2026-12",
+      "endDate": null,
+      "summary": "Co-founded an AI-focused product company building intelligent, user-centric digital products. I drive product vision, technology strategy and execution, from ideation and research through launch and continuous improvement.",
+      "achievements": [
+        "Launched Lexora Tools, a free hub of 63+ browser-based calculators and PDF, image and developer tools in 9 languages, with no sign-up and no file uploads.",
+        "Build and publish Lexora Labs' Android apps and games on Google Play, from duplicate-photo cleanup and offline legal documents to logic puzzles.",
+        "Own roadmaps, architecture and go-to-market, bringing LLMs, AI agents and automation into products and taking each from idea validation to launch."
+      ],
+      "technologies": ["Generative AI", "AI agents", "LLMs", "SaaS", "Android", "Kotlin", "AWS"]
+    },
+    {
       "id": "nexuslink",
       "company": "Nexuslink Services Pvt Ltd",
       "title": "Technical Project Manager",
       "location": "Ahmedabad, India",
       "startDate": "2025-12",
-      "endDate": null,
-      "summary": "Lead a 10–13 person team across client handling, development and delivery, while spending roughly 80% of my time hands-on in the code.",
+      "endDate": "2026-11",
+      "summary": "Led a 10–13 person team across client handling, development and delivery, while spending roughly 80% of my time hands-on in the code.",
       "achievements": [
         "Built Linkyfy, an AI-driven LinkedIn outreach SaaS, from an empty repository to production in two months — now serving 150+ customers.",
         "Delivered KiViP-Concierge, an AI agent service where models do the work and a human concierge reviews it, end-to-end including DevOps.",
-        "Own client communication, estimation and delivery planning, splitting time roughly 20% team leadership and 80% engineering."
+        "Owned client communication, estimation and delivery planning, splitting time roughly 20% team leadership and 80% engineering."
       ],
       "technologies": ["AI agents", "LLMs", "Python", "Laravel", "MySQL", "AWS", "DevOps"]
     },

@@ -11,7 +11,7 @@ Live: <https://bhavin-nakrani.github.io/career-portfolio/>
 | `/` | Homepage: hero, quick facts, about + AI focus, selected work, experience, skills, highlights, contact |
 | `/projects/` | All case studies with a category filter |
 | `/projects/<slug>/` | Individual case study (generated from Markdown) |
-| `/resume/` | On-screen two-page resume + PDF download |
+| `/resume/` | On-screen three-page resume + PDF download |
 | `/404.html` | Not-found page |
 | `/resume/print/`, `/og-card/` | Utility pages used to render the PDF and the social card (not indexed) |
 
