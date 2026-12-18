@@ -16,7 +16,7 @@
     {
       "id": "backend",
       "title": "Backend",
-      "blurb": "Sixteen years of PHP, with Python, Node.js and Java alongside.",
+      "blurb": "Seventeen years of PHP, with Python, Node.js and Java alongside.",
       "items": [
         { "name": "Symfony", "level": "primary" },
         { "name": "Laravel", "level": "primary" },
